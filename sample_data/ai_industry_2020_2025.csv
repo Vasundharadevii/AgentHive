@@ -1,0 +1,49 @@
+year,company,segment,region,revenue_musd,funding_musd,rnd_spend_musd,employees,model_releases,enterprise_adoption_pct
+2020,NovaMind Labs,Foundation Models,North America,499.2,535.5,144.5,1638,3,6.6
+2021,NovaMind Labs,Foundation Models,North America,858.8,974.0,239.4,4696,3,22.5
+2022,NovaMind Labs,Foundation Models,North America,1413.6,1388.6,312.3,8357,4,29.7
+2023,NovaMind Labs,Foundation Models,North America,2381.2,2310.5,818.0,9471,3,33.6
+2024,NovaMind Labs,Foundation Models,North America,3772.0,3405.5,895.6,20738,7,48.7
+2025,NovaMind Labs,Foundation Models,North America,6244.2,6295.6,,31942,7,53.7
+2020,Quanta Silicon,AI Chips,Asia-Pacific,401.9,322.9,84.7,1242,1,9.2
+2021,Quanta Silicon,AI Chips,Asia-Pacific,541.8,276.6,87.6,2082,5,20.8
+2022,Quanta Silicon,AI Chips,Asia-Pacific,756.9,242.5,127.2,3910,3,29.8
+2023,Quanta Silicon,AI Chips,Asia-Pacific,1137.7,731.5,239.3,5564,2,33.0
+2024,Quanta Silicon,AI Chips,Asia-Pacific,1686.1,1567.6,342.6,9960,7,47.7
+2025,Quanta Silicon,AI Chips,Asia-Pacific,2476.9,1137.1,795.9,13067,7,60.4
+2020,Helix Analytics,Enterprise AI,Europe,210.9,82.9,56.4,740,3,9.1
+2021,Helix Analytics,Enterprise AI,Europe,249.4,183.1,76.4,809,5,15.7
+2022,Helix Analytics,Enterprise AI,Europe,315.9,219.5,48.7,1730,3,26.1
+2023,Helix Analytics,Enterprise AI,Europe,409.3,390.6,124.3,1360,3,45.5
+2024,Helix Analytics,Enterprise AI,Europe,505.2,519.0,107.8,2959,5,41.1
+2025,Helix Analytics,Enterprise AI,Europe,605.1,667.1,,3432,8,50.1
+2020,Orbital Vision,Computer Vision,North America,162.5,170.3,29.4,574,2,6.4
+2021,Orbital Vision,Computer Vision,North America,195.2,229.3,48.8,670,0,24.6
+2022,Orbital Vision,Computer Vision,North America,225.9,205.6,39.4,1021,6,26.1
+2023,Orbital Vision,Computer Vision,North America,253.9,1690.2,71.7,1489,2,38.0
+2024,Orbital Vision,Computer Vision,North America,295.6,116.8,52.6,1258,7,43.1
+2025,Orbital Vision,Computer Vision,North America,324.5,165.3,83.1,1563,9,50.6
+2020,Lingua Systems,Foundation Models,Europe,628.7,226.3,169.0,2161,2,13.1
+2021,Lingua Systems,Foundation Models,Europe,1059.1,589.1,191.4,3544,0,17.9
+2022,Lingua Systems,Foundation Models,Europe,1767.3,615.1,474.0,8910,5,27.6
+2023,Lingua Systems,Foundation Models,Europe,3211.9,2614.9,749.2,10110,4,38.9
+2024,Lingua Systems,Foundation Models,Europe,4851.4,5138.7,1603.5,28811,9,46.7
+2025,Lingua Systems,Foundation Models,Europe,8119.7,3457.3,1994.0,34514,6,60.2
+2020,Aether Robotics,Robotics,Asia-Pacific,495.1,294.9,,2745,4,14.0
+2021,Aether Robotics,Robotics,Asia-Pacific,547.5,506.6,176.4,1859,2,21.9
+2022,Aether Robotics,Robotics,Asia-Pacific,588.1,249.2,201.0,3177,6,29.2
+2023,Aether Robotics,Robotics,Asia-Pacific,760.1,619.6,184.9,3472,6,42.9
+2024,Aether Robotics,Robotics,Asia-Pacific,934.5,632.4,284.9,4685,6,47.5
+2025,Aether Robotics,Robotics,Asia-Pacific,1196.2,830.3,271.1,6206,11,61.4
+2020,Cortex Cloud,AI Infrastructure,North America,404.3,286.6,127.4,1571,2,12.1
+2021,Cortex Cloud,AI Infrastructure,North America,574.9,229.7,200.9,3241,2,19.6
+2022,Cortex Cloud,AI Infrastructure,North America,839.8,930.0,130.8,3126,4,26.9
+2023,Cortex Cloud,AI Infrastructure,North America,1167.9,404.7,316.7,6311,5,41.4
+2024,Cortex Cloud,AI Infrastructure,North America,1759.1,591.3,334.9,5936,7,49.2
+2025,Cortex Cloud,AI Infrastructure,North America,2704.9,2300.2,435.2,13115,4,52.9
+2020,Sentinel AI,Enterprise AI,Asia-Pacific,490.1,492.9,135.9,2311,2,4.1
+2021,Sentinel AI,Enterprise AI,Asia-Pacific,679.0,600.4,229.6,2339,3,19.3
+2022,Sentinel AI,Enterprise AI,Asia-Pacific,891.4,511.8,210.0,4307,4,23.5
+2023,Sentinel AI,Enterprise AI,Asia-Pacific,1126.1,761.8,275.7,4140,8,37.0
+2024,Sentinel AI,Enterprise AI,Asia-Pacific,1697.9,1292.9,504.8,9608,8,50.3
+2025,Sentinel AI,Enterprise AI,Asia-Pacific,2257.0,1247.1,489.4,7942,5,58.6

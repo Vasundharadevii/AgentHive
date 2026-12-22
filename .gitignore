@@ -1,0 +1,17 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.DS_Store
+node_modules/
+frontend-react/dist/
+workspace/
+.env.*
+!.env.example
+*.log
